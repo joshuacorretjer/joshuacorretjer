@@ -32,5 +32,5 @@ I'm passionate about creating games and interactive experiences using **Unity, C
 
 - **LinkedIn:** [linkedin.com/in/joshua-e-corretjer-rivera](https://www.linkedin.com/in/joshua-e-corretjer-rivera/)
 - **GitHub:** [github.com/joshuacorretjer](https://github.com/joshuacorretjer)
-- **Itch.io:** [joshuacorretjer.itch.io](https://joshuacorretjer.itch.io)
+- **Itch.io:** [joshuacorretjer.itch.io](https://itch.io/profile/joshuacorretjer)
 
